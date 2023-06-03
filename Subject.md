@@ -20,7 +20,7 @@
   - [ ] The use of images of the minilibX is strongly recommended.
 
 ## Ray Tracing
-- [ ] You need at east these 3 simple geometric objects: plane, sphere, cylinder
+- [ ] You need at least these 3 simple geometric objects: plane, sphere, cylinder
 - [ ] If applicable, all possible intersections and the inside of the object must be handled correctly.
 - [ ] Your program must be able to resize the object’s unique properties: diameter for a sphere and the width and height for a cylinder. 
 - [ ] Your program must be able to apply translation and rotation transformation to objects, lights and cameras (except for spheres and lights that cannot be rotated).
