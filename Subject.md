@@ -42,7 +42,7 @@
       - R,G,B colors in range [0-255]:255, 255, 255
     - [ ] Camera
       <pre>
-      C -50.0,0,200,0,1 70
+      C -50.0,0,20 0,0,1 70
       </pre>
       - identifier: C 
       - x,y,z coordinates of the view point:-50.0,0,20
@@ -50,7 +50,7 @@
       - FOV : Horizontal field of view in degrees in range [0,180]:70
     - [ ] Light
       <pre>
-      L   -40.0,50.0,0.0  0.610,0,255
+      L   -40.0,50.0,0.0  0.6 10,0,255
       </pre>
       - identifier: L
       - x,y,z coordinates of the light point:-40.0,50.0,0.0
@@ -58,7 +58,7 @@
       - (unused in mandatory part)R,G,B colors in range [0-255]:10, 0, 255
     - [ ] Sphere
       <pre>
-      sp  0.0,0.0,20.6  12.6  10,0,255
+      sp  0.0,0.0,2 0.6  12.6  10,0,255
       </pre>
       - identifier: sp
       - x,y,z coordinates of the sphere center:0.0,0.0,20.6
@@ -90,7 +90,7 @@ C   -50,0,20       0,0,0        70
 L   -40,0,30                    0.7        255,255,255
 pl  0,0,0          0,1.0,0                 255,0,225
 sp  0,0,20                      20         255,0,0
-cy  50.0,0.0,20.6  0,0,1.014.2  21.42      10,0,255
+cy  50.0,0.0,20.6  0,0,1.0      14.2 21.42 10,0,255
 cy  50.0,0.0,20.6  0.0,0.0,1.0  14.2 21.42 10,0,255
      </pre>
 - [ ] If any misconfiguration of any kind is encountered in the file the program must exit properly and return "Error\n" followed by an explicit error message of your choice.
